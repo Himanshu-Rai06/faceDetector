@@ -1,0 +1,12 @@
+streamlit
+streamlit-webrtc
+av
+facenet-pytorch
+torch
+torchvision
+opencv-python-headless
+scikit-learn
+plotly
+pandas
+numpy
+pillow
